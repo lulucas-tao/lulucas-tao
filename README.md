@@ -34,5 +34,6 @@ My contributions
 
 - Served as Scrum Master and coordinated delivery planning, Jira tasks and team meetings.
 - Designed interface wireframes and mockups as the team's UI/UX designer.
+- Contributed fixes to ticket workflows, admin reporting and database mappings.
 
 The original repositories retain the team members' authorship and credits. I keep project source archives and supporting delivery materials in private repositories.
